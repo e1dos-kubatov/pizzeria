@@ -1,0 +1,6 @@
+{
+  "name": "Forno Bello",
+  "description": "Информационная система управления заказами в пиццерии с конструктором ингредиентов, базой клиентов и поддержкой TiDB Cloud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
